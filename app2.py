@@ -1,0 +1,4 @@
+print("whiggaadsflkjasklfjdskfjlaskfjlkfsaks")
+
+
+print ("amartya")
